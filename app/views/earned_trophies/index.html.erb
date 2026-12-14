@@ -1,7 +1,7 @@
 <h1>Trophies System</h1>
 <p>Set the number of actions of each type you want to perform.</p>
 
-<%= form_with scope: :actions, local: true do |form| %>
+<%= form_with scope: :actions, data: { turbo: false } do |form| %>
   <p>
     <%= form.label :get_coins %><br>
     <%= form.number_field :coins, step: 1 %>

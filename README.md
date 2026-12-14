@@ -1,25 +1,30 @@
-# README
+# Trophies
 
 Mini desafio para a vaga de Developer na Ribon.
 
-* Ruby 2.6.5p114 (2019-10-01 reision 67812)
+## Stack
 
-* Rails 6.0.2.1
+* Ruby 4.0.10 (see `.ruby-version`)
+* Rails 8.1.4.1
+* SQLite
+* Importmap + Turbo for JavaScript, Propshaft for assets — no Node.js/Yarn build step
 
-* SQLite version 3.8.7.2 2014-11-18 20:57:56
+## Setup
 
-* System dependencies
+```sh
+bin/setup
+```
 
-* Configuration
+This installs gems and prepares the database.
 
-* Database creation
+## Run
 
-* Database initialization
+```sh
+bin/rails server
+```
 
-* How to run the test suite
+## Test
 
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+```sh
+bin/rails test
+```
